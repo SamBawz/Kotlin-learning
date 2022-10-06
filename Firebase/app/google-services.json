@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1052367233009",
+    "firebase_url": "https://android-test-515c7-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "android-test-515c7",
+    "storage_bucket": "android-test-515c7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052367233009:android:77d0d9d4e3834f3f696e50",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1052367233009-4veuinglb0r4r4prd53a7aepjk0o5sv8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJAnlzdKGHtUra9pKZILjiM_OJG-pE3Kk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1052367233009-4veuinglb0r4r4prd53a7aepjk0o5sv8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
