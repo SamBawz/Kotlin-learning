@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.example.firebase.app-mergeDebugResources-33:/layout/activity_user.xml",
+        "source": "com.example.firebase.app-main-36:/layout/activity_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_user.xml",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_gallery.xml",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_gallery.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_main.xml"
+    }
+]
