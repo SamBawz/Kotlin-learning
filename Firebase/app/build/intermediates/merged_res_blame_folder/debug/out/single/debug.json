@@ -1,31 +1,55 @@
 [
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-mdpi_firebase_logo_foreground.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-mdpi\\firebase_logo_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-hdpi_firebase_logo_round.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-hdpi\\firebase_logo_round.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xhdpi_firebase_logo_round.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xhdpi\\firebase_logo_round.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-hdpi_firebase_logo_foreground.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-hdpi\\firebase_logo_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-xxxhdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-xxxhdpi\\firebase_logo.png"
     },
     {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-xxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-anydpi-v26\\ic_launcher.xml"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_user.xml.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_user.xml"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-anydpi-v26_firebase_logo.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-anydpi-v26\\firebase_logo.xml"
     },
     {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-xhdpi\\ic_launcher_round.webp"
     },
     {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxhdpi_firebase_logo_round.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xxhdpi\\firebase_logo_round.png"
+    },
+    {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_register.xml.flat",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_register.xml"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-hdpi\\ic_launcher_round.webp"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxxhdpi_firebase_logo_foreground.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xxxhdpi\\firebase_logo_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-mdpi_firebase_logo_round.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-mdpi\\firebase_logo_round.png"
     },
     {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_gallery.xml.flat",
@@ -36,24 +60,24 @@
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-mdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "com.example.firebase.app-merged_res-34:/layout_activity_user.xml.flat",
-        "source": "com.example.firebase.app-main-36:/layout/activity_user.xml"
-    },
-    {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\xml_backup_rules.xml.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\xml\\backup_rules.xml"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-hdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-hdpi\\firebase_logo.png"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-xhdpi\\ic_launcher.webp"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-anydpi-v24_firebase_logo.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-anydpi-v24\\firebase_logo.xml"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\drawable\\ic_launcher_background.xml"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_change_name.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_change_name.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxhdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xxhdpi\\firebase_logo.png"
     },
     {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\xml_data_extraction_rules.xml.flat",
@@ -64,12 +88,92 @@
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-xxxhdpi\\ic_launcher.webp"
     },
     {
-        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_main.xml.flat",
-        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_main.xml"
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-ldpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-ldpi\\firebase_logo.png"
     },
     {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-mdpi_ic_launcher.webp.flat",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xhdpi_firebase_logo_foreground.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xhdpi\\firebase_logo_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxxhdpi_firebase_logo_round.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xxxhdpi\\firebase_logo_round.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-anydpi-v26_firebase_logo_round.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-anydpi-v26\\firebase_logo_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_user.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_change_password.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-xxhdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-xxhdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxhdpi_firebase_logo_foreground.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xxhdpi\\firebase_logo_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-mdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-mdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xhdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xhdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-hdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-hdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-mdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-mdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable-xhdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-pngs-29:\\drawable-xhdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-xxxhdpi_firebase_logo.png.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-debug-35:\\mipmap-xxxhdpi\\firebase_logo.png"
+    },
+    {
+        "merged": "com.example.firebase.app-merged_res-34:/layout_activity_change_password.xml.flat",
+        "source": "com.example.firebase.app-main-36:/layout/activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_main.xml"
     },
     {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-merged_res-34:\\mipmap-hdpi_ic_launcher.webp.flat",

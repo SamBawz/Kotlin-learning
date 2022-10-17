@@ -15,18 +15,12 @@ import com.google.firebase.database.FirebaseDatabase
 
 class MainActivity : AppCompatActivity() {
 
-    //This variable is used to find views within the main activity. To enable view binding insert viewBinding = true into the module build.gradle script
-    //private lateinit var binding : ActivityMainBinding
-
     //Database connection
     private lateinit var database : DatabaseReference
 
-    @SuppressLint("CommitPrefEdits")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
-        //binding = ActivityMainBinding.inflate(layoutInflater)
 
         val text: TextView = findViewById(R.id.txtRegister)
         val loginButton : Button = findViewById(R.id.btnLogin)
@@ -69,6 +63,8 @@ class MainActivity : AppCompatActivity() {
                 if (it.child("password").value.toString() == userPassword) {
                     //Store the username as login data in the shared preferences
                     editor.putString("username", userName)
+                    editor.putString("avatar", it.child("avatar").value.toString())
+                    editor.putString("password", it.child("password").value.toString())
                     editor.apply()
                     //Switch to the user activity
                     val intent = Intent(this@MainActivity, UserActivity::class.java)

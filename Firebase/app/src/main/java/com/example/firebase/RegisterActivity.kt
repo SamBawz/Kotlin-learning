@@ -12,8 +12,6 @@ import com.example.firebase.databinding.ActivityRegisterBinding
 import com.google.firebase.database.DatabaseReference
 import com.google.firebase.database.FirebaseDatabase
 
-//This variable is used to find views within the main activity. To enable view binding insert viewBinding = true into the module build.gradle script
-@SuppressLint("StaticFieldLeak")
 private lateinit var database : DatabaseReference
 
 class RegisterActivity : AppCompatActivity() {

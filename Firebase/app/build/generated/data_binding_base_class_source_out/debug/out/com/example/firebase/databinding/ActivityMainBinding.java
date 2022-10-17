@@ -6,6 +6,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.ImageView;
+import android.widget.RelativeLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -31,15 +33,24 @@ public final class ActivityMainBinding implements ViewBinding {
   public final EditText editTxtPassword;
 
   @NonNull
+  public final ImageView imageView3;
+
+  @NonNull
+  public final RelativeLayout relativeLayout;
+
+  @NonNull
   public final TextView txtRegister;
 
   private ActivityMainBinding(@NonNull ConstraintLayout rootView, @NonNull Button btnLogin,
       @NonNull EditText editTxtName, @NonNull EditText editTxtPassword,
+      @NonNull ImageView imageView3, @NonNull RelativeLayout relativeLayout,
       @NonNull TextView txtRegister) {
     this.rootView = rootView;
     this.btnLogin = btnLogin;
     this.editTxtName = editTxtName;
     this.editTxtPassword = editTxtPassword;
+    this.imageView3 = imageView3;
+    this.relativeLayout = relativeLayout;
     this.txtRegister = txtRegister;
   }
 
@@ -88,6 +99,18 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.imageView3;
+      ImageView imageView3 = ViewBindings.findChildViewById(rootView, id);
+      if (imageView3 == null) {
+        break missingId;
+      }
+
+      id = R.id.relativeLayout;
+      RelativeLayout relativeLayout = ViewBindings.findChildViewById(rootView, id);
+      if (relativeLayout == null) {
+        break missingId;
+      }
+
       id = R.id.txtRegister;
       TextView txtRegister = ViewBindings.findChildViewById(rootView, id);
       if (txtRegister == null) {
@@ -95,7 +118,7 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((ConstraintLayout) rootView, btnLogin, editTxtName,
-          editTxtPassword, txtRegister);
+          editTxtPassword, imageView3, relativeLayout, txtRegister);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

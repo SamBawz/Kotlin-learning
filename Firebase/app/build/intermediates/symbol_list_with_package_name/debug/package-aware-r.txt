@@ -2499,6 +2499,7 @@ drawable design_ic_visibility
 drawable design_ic_visibility_off
 drawable design_password_eye
 drawable design_snackbar_background
+drawable firebase_logo
 drawable googleg_disabled_color_18
 drawable googleg_standard_color_18
 drawable ic_clock_black_24dp
@@ -2662,11 +2663,16 @@ id browser_actions_menu_item_icon
 id browser_actions_menu_item_text
 id browser_actions_menu_items
 id browser_actions_menu_view
+id btnApplyNewName
+id btnApplyNewPassword
+id btnCamera
+id btnChangeName
 id btnChangePassword
 id btnLogin
 id btnLogout
 id btnRegister
-id button
+id btnReturnToUser
+id btnUploadAvatar
 id buttonPanel
 id cache_measures
 id callMeasure
@@ -2746,6 +2752,8 @@ id easeIn
 id easeInOut
 id easeOut
 id east
+id editTextChangeName
+id editTextChangeName2
 id editTextChangePassword
 id editTextChangePassword2
 id editTxtName
@@ -2803,6 +2811,9 @@ id ifRoom
 id ignore
 id ignoreRequest
 id image
+id imageView
+id imageView3
+id imgViewAvatar
 id immediateStop
 id included
 id info
@@ -2923,6 +2934,8 @@ id progress_horizontal
 id radio
 id ratio
 id rectangles
+id relativeLayout
+id relativeLayout2
 id reverseSawtooth
 id right
 id rightToLeft
@@ -3041,6 +3054,10 @@ id transition_position
 id transition_scene_layoutid_cache
 id transition_transform
 id triangle
+id txtName
+id txtNameField
+id txtPassword
+id txtPasswordField
 id txtRegister
 id txtWelcomeUser
 id unchecked
@@ -3160,6 +3177,8 @@ layout abc_search_dropdown_item_icons_2line
 layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
+layout activity_change_name
+layout activity_change_password
 layout activity_gallery
 layout activity_main
 layout activity_register
@@ -3256,6 +3275,9 @@ layout text_view_with_line_height_from_layout
 layout text_view_with_line_height_from_style
 layout text_view_with_theme_line_height
 layout text_view_without_line_height
+mipmap firebase_logo
+mipmap firebase_logo_foreground
+mipmap firebase_logo_round
 mipmap ic_launcher
 mipmap ic_launcher_round
 plurals mtrl_badge_content_description

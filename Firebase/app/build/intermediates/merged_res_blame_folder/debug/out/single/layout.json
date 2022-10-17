@@ -4,10 +4,6 @@
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_register.xml"
     },
     {
-        "merged": "com.example.firebase.app-mergeDebugResources-33:/layout/activity_user.xml",
-        "source": "com.example.firebase.app-main-36:/layout/activity_user.xml"
-    },
-    {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_user.xml",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_user.xml"
     },
@@ -16,7 +12,19 @@
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_gallery.xml"
     },
     {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_change_password.xml",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_change_password.xml"
+    },
+    {
         "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_main.xml",
         "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.firebase.app-mergeDebugResources-33:/layout/activity_change_password.xml",
+        "source": "com.example.firebase.app-main-36:/layout/activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-mergeDebugResources-33:\\layout\\activity_change_name.xml",
+        "source": "C:\\Users\\sambo\\.gradle\\daemon\\7.4\\com.example.firebase.app-main-36:\\layout\\activity_change_name.xml"
     }
 ]

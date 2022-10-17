@@ -6,7 +6,7 @@
     <color name="purple_700">#FF3700B3</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="white">#FFFFFF</color>
     <string name="app_name">Firebase</string>
     <string name="default_web_client_id" translatable="false">1052367233009-4veuinglb0r4r4prd53a7aepjk0o5sv8.apps.googleusercontent.com</string>
     <string name="firebase_database_url" translatable="false">https://android-test-515c7-default-rtdb.europe-west1.firebasedatabase.app</string>
